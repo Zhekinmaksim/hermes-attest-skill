@@ -1,0 +1,7 @@
+{
+  "name": "AgentIdentity",
+  "description": "Attestation schema for AI agent identity verification",
+  "schema": "address owner, string agentName, string version, string platform",
+  "resolver": "0x0000000000000000000000000000000000000000",
+  "revocable": true
+}

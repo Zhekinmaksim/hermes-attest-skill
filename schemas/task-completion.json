@@ -1,0 +1,7 @@
+{
+  "name": "TaskCompletion",
+  "description": "Attestation schema for AI agent task completion proof",
+  "schema": "string taskType, bytes32 taskHash, string description, uint64 timestamp",
+  "resolver": "0x0000000000000000000000000000000000000000",
+  "revocable": true
+}

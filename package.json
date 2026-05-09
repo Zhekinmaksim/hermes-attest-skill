@@ -1,0 +1,14 @@
+{
+  "name": "hermes-attest",
+  "version": "0.1.0",
+  "type": "commonjs",
+  "description": "Agent attestation via Ethereum Attestation Service (EAS)",
+  "scripts": {
+    "attest": "node scripts/attest.js"
+  },
+  "dependencies": {
+    "@ethereum-attestation-service/eas-sdk": "^2.7.0",
+    "ethers": "^6.13.0",
+    "dotenv": "^16.4.0"
+  }
+}

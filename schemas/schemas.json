@@ -1,0 +1,12 @@
+{
+  "agent-identity": {
+    "schema": "address owner, string agentName, string version, string platform",
+    "description": "Attests that an AI agent exists, is controlled by a known owner address, runs on a named platform (e.g. Hermes), and declares its version.",
+    "revocable": true
+  },
+  "task-completion": {
+    "schema": "string taskType, bytes32 taskHash, string description, uint64 timestamp",
+    "description": "Attests that an agent completed a specific task. taskHash is keccak256 of the task content for verifiability without content exposure. References agent identity via refUID.",
+    "revocable": true
+  }
+}
